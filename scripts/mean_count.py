@@ -17,5 +17,5 @@ with open("results/mean_count.txt", "w") as f:
 
 print("Saved the result in results/mean_count.txt")
 
-$ git config --global user.name "annamish1"
-$ git config --global user.email bt723671@uni-bayreuth.de
+# git config --global user.name "annamish1"
+# git config --global user.email bt723671@uni-bayreuth.de
